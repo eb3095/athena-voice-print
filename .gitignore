@@ -1,0 +1,11 @@
+# Voice sample directories - do not commit audio files
+clips/
+dist/
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
